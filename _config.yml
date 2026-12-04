@@ -1,0 +1,25 @@
+title: Recipes
+description: A collection of my favorite recipes.
+# The site is served at https://d1str0.github.io/recipes/
+baseurl: "/recipes"
+url: "https://d1str0.github.io"
+
+markdown: kramdown
+
+collections:
+  recipes:
+    output: true
+    permalink: /:collection/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: recipes
+    values:
+      layout: recipe
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - _site
