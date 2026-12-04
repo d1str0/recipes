@@ -3,6 +3,7 @@ description: A collection of my favorite recipes.
 # The site is served at https://recipes.d1str0.com/
 baseurl: ""
 url: "https://recipes.d1str0.com"
+github_repo: "https://github.com/d1str0/recipes"
 
 markdown: kramdown
 

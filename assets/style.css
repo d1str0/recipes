@@ -74,7 +74,7 @@ a { color: var(--link); }
   font-size: clamp(6px, 2vw, 13px);
   line-height: 1.15;
 }
-.site-footer { padding-top: 40px; padding-bottom: 40px; color: var(--muted); font-size: .9rem; }
+.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 40px; padding-bottom: 40px; color: var(--muted); font-size: .9rem; }
 
 /* Search */
 .search-panel { padding: 28px 0 8px; }
