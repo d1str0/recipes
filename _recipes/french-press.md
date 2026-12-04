@@ -1,6 +1,6 @@
 ---
 title: French Press
-description: Clean, low-sediment French press coffee with a long steep and no pressing.
+description: "20:250 coffee to water ratio. Long steep, no press."
 category: Drink
 tags: [coffee]
 ---

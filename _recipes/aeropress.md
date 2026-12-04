@@ -1,6 +1,6 @@
 ---
 title: AeroPress
-description: A quick, forgiving AeroPress cup with a short steep and a gentle swirl.
+description: "18:250 coffee to water ratio. Quick wiggle, 3 minute plunge."
 category: Drink
 tags: [coffee]
 source: James Hoffmann's AeroPress technique
