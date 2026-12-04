@@ -20,7 +20,7 @@ layout: default
     {% if page.variants.size > 0 %}
     <div class="variant-picker" role="group" aria-label="{{ page.variant_label | default: 'Version' }}">
       <span class="variant-label">{{ page.variant_label | default: "Version" }}</span>
-      {% for v in page.variants %}<button type="button" class="chip" data-variant-choice="{{ v.id }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ v.name }}</button>
+      {% for v in page.variants %}<button type="button" class="chip" data-variant-choice="{{ v.id }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ v.name }}{% if v.rating %} <span class="stars" aria-hidden="true">{% for i in (1..v.rating) %}★{% endfor %}</span><span class="visually-hidden">({{ v.rating }} {% if v.rating == 1 %}star{% else %}stars{% endif %})</span>{% endif %}</button>
       {% endfor %}
     </div>
     {% endif %}

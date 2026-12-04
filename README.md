@@ -35,7 +35,10 @@ variants:
     name: Original
   - id: psl
     name: Pumpkin Spice Latte
+    rating: 3                # optional: shown as ★★★ on the button
 ```
+
+The first version listed is shown by default.
 
 The recipe page then shows a selector. Write the shared steps normally, and tag anything that belongs to one version by starting it with `{: data-variant="id"}`:
 
