@@ -22,8 +22,9 @@
 
   --radius: 12px;
   /* Same typefaces as fallowrestaurant.com (loaded from Google Fonts in default.html) */
-  --font: "IM Fell English", Georgia, serif;
-  --serif: "IM Fell English", Georgia, serif;
+  /* EB Garamond is loaded with only digits and fractions, so it draws numbers and IM Fell draws letters */
+  --font: "EB Garamond", "IM Fell English", Georgia, serif;
+  --serif: "EB Garamond", "IM Fell English", Georgia, serif;
   --ui-font: "Scheherazade New", Georgia, serif;
   color-scheme: light dark;
 }
@@ -42,7 +43,7 @@
   }
 }
 
-* { box-sizing: border-box; }
+* { box-sizing: border-box; font-variant-numeric: lining-nums; }
 
 body {
   margin: 0;

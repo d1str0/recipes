@@ -1,6 +1,6 @@
 ---
 title: Cinnamon Rolls
-description: One dough, three flavors. Pumpkin Spice Latte, Original, or Nutella Strawberry.
+description: Best cinnamon rolls ever.
 category: Dessert
 tags: [baking, pumpkin-spice, nutella]
 source: https://www.youtube.com/watch?v=QsMNoGvPAJ4
@@ -78,7 +78,7 @@ Makes 12 rolls.
 
 1. Make the tangzhong: in a saucepan over medium heat, cook the water and 30 g flour, whisking constantly, until it's as thick as frosting and reaches 175°F.
 2. Transfer the tangzhong to the stand mixer bowl and add the cold buttermilk. Mix slowly to prevent lumps.
-3. Add the 450 g flour, sugar, salt, and yeast. Crack the eggs into a separate bowl first, then add them.
+3. Add the 450 g flour, sugar, salt, and yeast. Crack the eggs into a separate bowl first, then add them (trust me, you don't want shells falling into the whole batch).
 4. Mix with the dough hook at low-medium speed, speeding up as it comes together. Add flour 1 tsp at a time as needed, until the dough just starts clearing the sides of the bowl.
 5. Add the 70 g butter 10 g at a time, letting each piece mix in fully before adding the next. This makes a brioche-like dough.
 6. Let it knead for 6 more minutes.
@@ -86,13 +86,13 @@ Makes 12 rolls.
 
 ### Shaping
 
-1. Oil the work surface and roll the dough out with an oiled rolling pin into a rectangle about 12" deep and 20" wide.
+1. Oil the work surface and roll the dough out with an oiled rolling pin into a rectangle about 12 inches deep and 20 inches wide.
 2. {: data-variant="original"} Spread the 60 g butter across the dough. Use your hands if the butter isn't soft enough to spread.
 3. {: data-variant="original"} Whisk together the sugar, brown sugar, and cinnamon, then use a sieve to spread it evenly over the butter.
 4. {: data-variant="psl"} Spread the pumpkin purée across the dough.
 5. {: data-variant="psl"} Whisk together the sugars and spices, then use a sieve to spread the mix evenly over the pumpkin. Kosher salt won't pass through a sieve, so pulverize it first or sprinkle it over separately.
 6. {: data-variant="nutella"} Spread the Nutella across the dough in a thin layer.
-7. Roll the dough up tightly into a 20" long log. Cut it into 12 rolls, leaving room to trim off the ragged ends.
+7. Roll the dough up tightly into a 20-inch log. Cut it into 12 rolls, leaving room to trim off the ragged ends.
 8. Spray and line a baking pan, and place the rolls in 3 rows of 4 with room between them.
 9. Cover with oiled plastic wrap and proof for 1 hour. Or refrigerate overnight, then take them out and let them warm up and rise for 1½ hours.
 
