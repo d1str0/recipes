@@ -2,7 +2,7 @@
 
 A searchable recipe site built with Jekyll and hosted on GitHub Pages.
 
-Live at **https://d1str0.github.io/recipes/** once Pages is turned on.
+Live at **https://recipes.d1str0.com/**.
 
 ## Adding a recipe
 
@@ -10,7 +10,7 @@ Live at **https://d1str0.github.io/recipes/** once Pages is turned on.
 2. Fill in the front matter (title, description, category, tags) and write the ingredients and steps in Markdown.
 3. Commit and push. GitHub Pages rebuilds the site in a minute or two.
 
-The file name becomes the URL: `_recipes/banana-bread.md` → `/recipes/recipes/banana-bread/`.
+The file name becomes the URL: `_recipes/banana-bread.md` → `/recipes/banana-bread/`.
 
 ### Front matter fields
 
@@ -41,7 +41,7 @@ In the repository on GitHub: **Settings → Pages → Build and deployment**, se
 With Docker:
 
 ```bash
-docker run --rm -it -p 4000:4000 -v "$PWD":/srv/jekyll jekyll/jekyll:4 jekyll serve --baseurl /recipes
+docker run --rm -it -p 4000:4000 -v "$PWD":/srv/jekyll jekyll/jekyll:4 jekyll serve
 ```
 
-Then open http://localhost:4000/recipes/.
+Then open http://localhost:4000/.
