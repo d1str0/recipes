@@ -69,9 +69,9 @@ a { color: var(--link); }
 .brand pre {
   margin: 0;
   font-family: Menlo, "SF Mono", Consolas, "DejaVu Sans Mono", monospace;
-  /* ~94 columns wide: scale with the viewport so it always fits */
-  font-size: clamp(4px, 1.3vw, 9px);
-  line-height: 1;
+  /* ~67 columns wide: scale with the viewport so it always fits */
+  font-size: clamp(6px, 2vw, 13px);
+  line-height: 1.15;
 }
 .site-footer { padding-top: 40px; padding-bottom: 40px; color: var(--muted); font-size: .9rem; }
 
