@@ -6,6 +6,10 @@ tags: [tag-one, tag-two]  # shown as #tag-one #tag-two, searchable
 # image: /assets/images/recipe-name.jpg   # optional
 # source: https://example.com/original     # optional
 # source_name: Someone's Original Recipe   # optional link text for source
+# variant_label: Flavor                   # optional: for recipes with versions, see README
+# variants:
+#   - id: original
+#     name: Original
 ---
 
 ## Ingredients

@@ -24,6 +24,28 @@ The file name becomes the URL: `_recipes/banana-bread.md` → `/recipes/banana-b
 | `source` | no | Where the recipe came from (URL or text), shown as "Based on …" |
 | `source_name` | no | Link text for a `source` URL |
 
+### Recipes with versions (e.g. flavors)
+
+When a recipe has a few versions that share most of the steps, list them in the front matter:
+
+```yaml
+variant_label: Flavor        # optional, defaults to "Version"
+variants:
+  - id: original
+    name: Original
+  - id: psl
+    name: Pumpkin Spice Latte
+```
+
+The recipe page then shows a selector. Write the shared steps normally, and tag anything that belongs to one version by starting it with `{: data-variant="id"}`:
+
+```markdown
+4. {: data-variant="original"} Spread the filling: sugar and cinnamon.
+5. {: data-variant="psl"} Spread the filling: PSL spice mix.
+```
+
+Only the chosen version's lines show, and step numbers stay in order. A line can belong to several versions: `{: data-variant="original psl"}`. The tag also works on a paragraph or note: put it on its own line right after it. The choice is remembered and kept in the link (`?version=psl`), so you can share a specific version.
+
 ## Features
 
 - Instant search across titles, descriptions, hashtags, and ingredients. Click a hashtag to search for it. Press `/` to focus it, `Enter` to open the top result, `Esc` to clear.

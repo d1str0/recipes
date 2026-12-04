@@ -153,6 +153,16 @@ a { color: var(--link); }
 
 
 
+.variant-picker {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  margin: 0 0 16px; padding: 12px 14px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.variant-label {
+  font-family: var(--ui-font); font-size: .85rem; text-transform: uppercase; letter-spacing: 1px;
+  color: var(--muted); margin-right: 4px;
+}
+
 .recipe-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
 
 .hero { width: 100%; border-radius: var(--radius); margin: 16px 0; display: block; }
@@ -194,4 +204,7 @@ a { color: var(--link); }
   .recipe-body li.done { text-decoration: none; opacity: 1; color: #000; }
   .recipe-body h2 { break-after: avoid; }
   .recipe-body li { break-inside: avoid; }
+  .variant-picker { border: 0; padding: 0; background: none; }
+  .variant-picker .chip[aria-pressed="false"] { display: none; }
+  .variant-picker .chip[aria-pressed="true"] { background: none; color: #000; border-color: #000; }
 }

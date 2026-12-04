@@ -17,6 +17,14 @@ layout: default
     </ul>
     {% endif %}
 
+    {% if page.variants.size > 0 %}
+    <div class="variant-picker" role="group" aria-label="{{ page.variant_label | default: 'Version' }}">
+      <span class="variant-label">{{ page.variant_label | default: "Version" }}</span>
+      {% for v in page.variants %}<button type="button" class="chip" data-variant-choice="{{ v.id }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ v.name }}</button>
+      {% endfor %}
+    </div>
+    {% endif %}
+
     <div class="recipe-actions no-print">
       <button type="button" id="wake-lock" hidden aria-pressed="false">Keep screen on</button>
       <button type="button" onclick="window.print()">Print</button>

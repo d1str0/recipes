@@ -1,4 +1,29 @@
 (function () {
+  // Versions (e.g. flavors): show only the parts of the recipe tagged with the
+  // chosen version. Tag content in Markdown with {: data-variant="id"}.
+  var picker = document.querySelector(".variant-picker");
+  if (picker) {
+    var buttons = picker.querySelectorAll("[data-variant-choice]");
+    var ids = Array.prototype.map.call(buttons, function (b) { return b.dataset.variantChoice; });
+    var variantKey = "recipe-variant:" + location.pathname;
+    var choose = function (id, remember) {
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.variantChoice === id)); });
+      document.querySelectorAll(".recipe-body [data-variant]").forEach(function (el) {
+        el.hidden = el.dataset.variant.split(/\s+/).indexOf(id) === -1;
+      });
+      if (remember) localStorage.setItem(variantKey, id);
+      var url = new URL(location.href);
+      url.searchParams.set("version", id);
+      history.replaceState(null, "", url);
+    };
+    var fromUrl = new URLSearchParams(location.search).get("version");
+    var stored = localStorage.getItem(variantKey);
+    choose([fromUrl, stored].filter(function (id) { return ids.indexOf(id) !== -1; })[0] || ids[0], false);
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () { choose(b.dataset.variantChoice, true); });
+    });
+  }
+
   // Tap an ingredient or step to mark it done. State is remembered per recipe.
   var key = "recipe-progress:" + location.pathname;
   var saved = {};
@@ -11,6 +36,7 @@
     if (saved[i]) li.classList.add("done");
     var toggle = function (e) {
       if (e.target.closest("a")) return;
+      e.stopPropagation(); // a nested item shouldn't also toggle its parent step
       li.classList.toggle("done");
       saved[i] = li.classList.contains("done");
       localStorage.setItem(key, JSON.stringify(saved));
