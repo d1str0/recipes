@@ -44,4 +44,4 @@ layout: default
   <p class="source">Based on {% if page.source contains '://' %}<a href="{{ page.source }}">{{ page.source_name | default: page.source }}</a>{% else %}{{ page.source }}{% endif %}</p>
   {% endif %}
 </article>
-<script src="{{ '/assets/recipe.js' | relative_url }}"></script>
+<script src="{{ '/assets/recipe.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

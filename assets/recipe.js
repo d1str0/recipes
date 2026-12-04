@@ -101,8 +101,11 @@
     };
     shareBtn.addEventListener("click", function () {
       var url = location.href;
-      if (navigator.share && matchMedia("(pointer: coarse)").matches) {
-        navigator.share({ title: document.title, url: url }).catch(function () {});
+      if (navigator.share) {
+        navigator.share({ title: document.title, url: url }).catch(function (err) {
+          // AbortError just means the share sheet was closed.
+          if (!err || err.name !== "AbortError") copy(url);
+        });
       } else if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(url).then(function () { flash("Link copied"); }, function () { copy(url); });
       } else {
