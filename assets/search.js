@@ -62,16 +62,27 @@
     });
   }
 
+  var SHARE_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M12 3v12"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M8 11H6a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2"/></svg>';
+
   function card(r) {
     var tags = r.hashtags.map(function (t) {
       return '<button type="button" class="hashtag" data-tag="' + escapeHtml(t) + '">#' + escapeHtml(t) + "</button>";
     }).join("");
     return '<li><article class="card">' +
+      '<button type="button" class="card-share" data-url="' + escapeHtml(r.url) + '" data-title="' + escapeHtml(r.title) + '" aria-label="Share ' + escapeHtml(r.title) + '" title="Share">' + SHARE_ICON + "</button>" +
       '<h2><a class="card-link" href="' + escapeHtml(r.url) + '">' + escapeHtml(r.title) + "</a></h2>" +
       (r.description ? "<p>" + escapeHtml(r.description) + "</p>" : "") +
       (tags ? '<div class="hashtags">' + tags + "</div>" : "") +
       "</article></li>";
   }
+
+  // Share icon on each card.
+  results.addEventListener("click", function (e) {
+    var b = e.target.closest(".card-share");
+    if (!b) return;
+    window.shareRecipe(new URL(b.dataset.url, location.href).href, b.dataset.title);
+  });
 
   // Clicking a hashtag searches for it.
   results.addEventListener("click", function (e) {

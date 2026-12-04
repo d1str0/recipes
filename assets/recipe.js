@@ -61,56 +61,11 @@
   });
   actions.appendChild(resetBtn);
 
-  // Share: the phone's share sheet where available, otherwise copy the link.
-  // The link includes the chosen version (e.g. ?version=psl).
+  // Share this page; the link includes the chosen version (e.g. ?version=psl).
   var shareBtn = document.getElementById("share");
   if (shareBtn) {
-    var flash = function (text) {
-      shareBtn.textContent = text;
-      setTimeout(function () { shareBtn.textContent = "Share"; }, 2000);
-    };
-    var legacyCopy = function (url) {
-      var t = document.createElement("textarea");
-      t.value = url;
-      t.setAttribute("readonly", "");
-      t.style.cssText = "position:fixed;opacity:0";
-      document.body.appendChild(t);
-      t.select();
-      var ok = false;
-      try { ok = document.execCommand("copy"); } catch (e) {}
-      t.remove();
-      return ok;
-    };
-    var showLink = function (url) {
-      var box = document.getElementById("share-link");
-      if (!box) {
-        box = document.createElement("input");
-        box.id = "share-link";
-        box.className = "share-link";
-        box.readOnly = true;
-        box.setAttribute("aria-label", "Recipe link");
-        shareBtn.parentNode.appendChild(box);
-      }
-      box.value = url;
-      box.focus();
-      box.select();
-    };
-    var copy = function (url) {
-      if (legacyCopy(url)) flash("Link copied");
-      else showLink(url);
-    };
     shareBtn.addEventListener("click", function () {
-      var url = location.href;
-      if (navigator.share) {
-        navigator.share({ title: document.title, url: url }).catch(function (err) {
-          // AbortError just means the share sheet was closed.
-          if (!err || err.name !== "AbortError") copy(url);
-        });
-      } else if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function () { flash("Link copied"); }, function () { copy(url); });
-      } else {
-        copy(url);
-      }
+      window.shareRecipe(location.href, document.title);
     });
   }
 
